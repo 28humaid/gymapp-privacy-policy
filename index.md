@@ -74,13 +74,13 @@ The released app connects to the server over HTTPS. For a server run by a gym, t
 - When a gym deletes a member or staff account in the app, the account is deactivated and hidden, and sign-in is disabled. **The records are not automatically erased** and remain stored on the server.
 - In-app notifications are deleted after 90 days.
 
-## 7. Requesting deletion of your data
+## 7. Deactivating your account
 
-You can ask for your account and personal data to be deleted. Ask your gym, or email helpdesk@timewatchindia.com with your name, user code, gym and branch. Do not send your password. Your request may need to be verified. If your gym runs its own server, we will pass the request to your gym. Some records, such as payment records, may have to be kept where the law requires it. You will be told what has been deleted and what has been kept.
+The app does not currently support permanently erasing account records. Your gym can deactivate your account at any time — this disables sign-in and hides the account from normal use — but, as explained in Section 6, the underlying records remain stored on the server. If you would like your account deactivated, ask your gym, or email helpdesk@timewatchindia.com with your name, user code, gym and branch (do not send your password).
 
 ## 8. Your choices and rights
 
-You can ask to see, correct or delete your data, or withdraw your consent, by contacting your gym. You can also contact us, and we will act on the request or pass it to your gym. Some features, such as attendance by face or fingerprint, will stop working if you withdraw consent for them. You can also complain to the data protection authority that applies to you.
+You can ask to see or correct your data, request that your account be deactivated, or withdraw your consent, by contacting your gym. You can also contact us, and we will act on the request or pass it to your gym. Some features, such as attendance by face or fingerprint, will stop working if you withdraw consent for them. You can also complain to the data protection authority that applies to you.
 
 ## 9. Children
 
